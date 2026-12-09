@@ -1,5 +1,6 @@
 // minimal Beispiel für den Wasser Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Water_Sensor
 
 // Pin, an dem der Wasser Sensor angeschlossen ist
 const int sensorPin = 2;
