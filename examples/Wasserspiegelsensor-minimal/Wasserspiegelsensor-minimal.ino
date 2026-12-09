@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Water_Sensor_minimal.ino");
+    Serial.println("Wasserspiegelsensor-minimal.ino");
 
     // der Sensor ist ein Eingang
     pinMode(sensorPin, INPUT);
